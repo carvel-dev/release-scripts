@@ -158,27 +158,27 @@ products:
     shasum: 08544ac06810c4a5e2ad67e86e1a7a32a1775caf198fb34136d1ef96bc450935
     filename: vendir-windows-amd64.exe
 - product: kctrl
-  version: v0.61.0
+  version: v0.61.1
   github:
     url: github.com/carvel-dev/kapp-controller
   assets:
   - os: darwin
     arch: amd64
-    shasum: 57acd694e2342e17868a175e898eaad2ec06cadcd0a2c6872d36321eb73f4d5c
+    shasum: 5b761d9d85e10bbc04437aeb38a76d25fdb7dd0482c108914e5d34a99b7edc3a
     filename: kctrl-darwin-amd64
   - os: darwin
     arch: arm64
-    shasum: 3d36711165909295630d6fe2a0bf6222eed95ebe661fbb651b4fab317e1e5000
+    shasum: f6c5b2b2ca0c9b6fe5bcea6335a00096f8ac18e3192f5cdf145ed4a515abc260
     filename: kctrl-darwin-arm64
   - os: linux
     arch: amd64
-    shasum: 5ed3e71841c2806f0f1f46059a32eceed05318c09831ed79aabfbcf94f1d2624
+    shasum: d16742b9f893063ec5a44d0ad706f3f959411df45f513f5b865984695b16b748
     filename: kctrl-linux-amd64
   - os: linux
     arch: arm64
-    shasum: 31f0eedb115b30222f9fd285a6352183be98815942445e26b9bb79df7cdca2f7
+    shasum: 878b063985dbccf95d7ec30a70f23d3b2d9e96b9e29f91b7079fb97cc7cd8425
     filename: kctrl-linux-arm64
   - os: windows
     arch: amd64
-    shasum: e6c540166c2829d2e9748bacac89f3a656a185671700bbeed397a66b381262fb
+    shasum: 6cc15b27875ddab22a849860b36acf5361b0a5685017d05a7ae26c525ad55509
     filename: kctrl-windows-amd64.exe
