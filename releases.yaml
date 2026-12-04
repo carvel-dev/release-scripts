@@ -87,29 +87,29 @@ products:
     shasum: d1076d50b108b1009a59fb24cebf9de54c0c39b1663cf83762441e13d618e075
     filename: kbld-windows-arm64.exe
 - product: kapp
-  version: v0.66.2
+  version: v0.66.3
   github:
     url: github.com/carvel-dev/kapp
   assets:
   - os: darwin
     arch: amd64
-    shasum: e93b89fbd1a15495725119bb4a0fd70b98efaa206532f9c8398ad4ad7a05c8aa
+    shasum: a9193ea7251f309082fe32f4763689ddc04cee5e00d5a61d6a9fe5ae99b23d9a
     filename: kapp-darwin-amd64
   - os: darwin
     arch: arm64
-    shasum: 80fedd817c6df60253ba73b1f3d15a87daba5d401113cd74b2332899036a5a93
+    shasum: aff52d7e503ccda0fdff355dee96094bd20620b3f064840ebcfae428dd362f93
     filename: kapp-darwin-arm64
   - os: linux
     arch: amd64
-    shasum: 48122dc249e48f8c92e2b3613fb4672950aaef2570248655fbede4c4d57b08a3
+    shasum: b115e720875b6cb660922bfc7b5f29cc63a70e2847b457d0c8c7dc435130d1eb
     filename: kapp-linux-amd64
   - os: linux
     arch: arm64
-    shasum: 3c2fc725afee527a0e38b4da55e41bdddf608d27a1ee830c29ba566132366fcb
+    shasum: abe8120683ca8f59d7b8b4ddb65398431f8a71d0e0a5934351371fe02c7c8d85
     filename: kapp-linux-arm64
   - os: windows
     arch: amd64
-    shasum: 13e430858479a68bee76bae1edc1049431b2ef200f20a8917bd62173d0875608
+    shasum: 4331be7cab44e0b8497ee51e45f859ea4460da26685d8031417c8af9ef83a761
     filename: kapp-windows-amd64.exe
 - product: kwt
   version: v0.0.8
